@@ -1,0 +1,4 @@
+Applicant,Income,Loan_Amount,Payment_History_Score,Previous_Defaults,Model_Prediction,Confidence,Decision
+Good Profile,"₹7,000,000","₹1,500,000",780,0,Not Creditworthy,47.00%,REVIEW
+Medium Profile,"₹4,500,000","₹2,500,000",650,1,Creditworthy,51.00%,REVIEW
+Poor Profile,"₹2,500,000","₹3,500,000",520,3,Creditworthy,52.00%,REVIEW

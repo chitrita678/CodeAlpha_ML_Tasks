@@ -1,0 +1,1 @@
+Age,Income,Loan_Amount,Loan_Duration_Months,Previous_Defaults,Employment_Years,Credit_Utilization,Monthly_Debt_Payments,Savings_Account,Payment_History_Score,Debt_to_Income_Ratio,Loan_to_Income_Ratio,Savings_to_Loan_Ratio,Risk_Score,Monthly_Income,Monthly_Loan_Payment
